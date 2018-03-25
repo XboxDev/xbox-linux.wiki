@@ -1,1 +1,5 @@
-Welcome to the xbox-linux wiki!
+## Linux 4.15 for the x86 Xbox original
+
+Console BGRA framebuffer output from `simplefb` via `/dev/fb0`:
+
+![](https://github.com/haxar/xbox-linux/wiki/fb0.png)
