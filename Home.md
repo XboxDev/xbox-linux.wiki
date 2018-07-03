@@ -2,4 +2,4 @@
 
 Console BGRA framebuffer output from `simplefb` via `/dev/fb0`:
 
-![](https://github.com/haxar/xbox-linux/wiki/fb0.png)
+![](https://github.com/XboxDev/xbox-linux/wiki/fb0.png)
